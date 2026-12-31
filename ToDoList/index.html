@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My To Do List</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple To Do List application">
+    <meta name="author" content="MahatiGiri">
+    <meta name="keywords" content="todolist,mylist,tasktodo">
+</head>
+
+<body>
+    <h1>MY TO DO LIST</h1>
+
+    <form id="new-task-form">
+
+        <input type="text" id="new-task-input" placeholder="Enter your task" required>
+
+        <input type="submit" id="new-task-submit" value="Add Task">
+
+    </form>
+
+    <h2>My Tasks</h2>
+
+    <div id="tasks">
+        <div class="task">
+            <inputtype="text" class="text" value="A new task" readonly>
+
+            <button class="edit">Edit</button>
+
+            <button class="delete">Delete</button>
+        </div>
+    </div>
+
+    <script src="todolist.js"></script>
+
+</body>
+</html>

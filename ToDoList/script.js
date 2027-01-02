@@ -158,6 +158,9 @@ window.addEventListener('load', () => {
 
         });
 
+        // 6. Clear input field
+        input.value = '';
+
     });
 
 });

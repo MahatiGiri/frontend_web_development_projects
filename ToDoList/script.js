@@ -151,6 +151,30 @@ window.addEventListener('load', () => {
         list.appendChild(task_el);
 
 
+        // 4. Edit Button Event
+        task_edit_el.addEventListener('click', () => {
+
+            if (task_edit_el.innerText === 'Edit') {
+
+                task_edit_el.innerText = 'Save';
+                task_input_el.removeAttribute('readonly');
+                task_input_el.focus();
+
+            } else {
+
+                if (task_input_el.value.trim() === "") {
+                    alert("Task cannot be empty!");
+                    task_input_el.focus();
+                    return;
+                }
+
+                task_edit_el.innerText = 'Edit';
+                task_input_el.setAttribute('readonly', 'readonly');
+
+            }
+
+        });
+
         // 5. Delete Button Event
         task_delete_el.addEventListener('click', () => {
 
